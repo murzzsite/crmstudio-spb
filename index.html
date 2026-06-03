@@ -1,0 +1,622 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CRM Studio — интеграция CRM-систем и веб-дизайн. Санкт-Петербург</title>
+  <meta name="description" content="Интегрируем amoCRM, Битрикс24, HubSpot. Создаём сайты и лендинги. Автоматизируем продажи и бизнес-процессы. Санкт-Петербург, удалённо по всей России.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- ===== HEADER ===== -->
+<header class="header" id="header">
+  <div class="container header__inner">
+    <a href="#" class="logo">
+      <span class="logo__icon">
+        <svg width="30" height="30" viewBox="0 0 30 30" fill="none"><rect width="30" height="30" rx="8" fill="#4338ca"/><rect x="7" y="7" width="7" height="7" rx="2" fill="#a5b4fc"/><rect x="16" y="7" width="7" height="7" rx="2" fill="#fff" opacity=".5"/><rect x="7" y="16" width="7" height="7" rx="2" fill="#fff" opacity=".5"/><rect x="16" y="16" width="7" height="7" rx="2" fill="#a5b4fc"/></svg>
+      </span>
+      <span class="logo__text">CRM<span class="logo__accent">Studio</span></span>
+    </a>
+    <nav class="nav" id="nav">
+      <a href="#services">Услуги</a>
+      <a href="#crm">CRM-системы</a>
+      <a href="#works">Кейсы</a>
+      <a href="#process">Процесс</a>
+      <a href="#reviews">Отзывы</a>
+      <a href="#contact">Связаться</a>
+    </nav>
+    <div class="header__right">
+      <a href="tel:+78124567890" class="header__phone">+7 (812) 456-78-90</a>
+      <a href="#contact" class="btn btn--sm">Обсудить проект</a>
+    </div>
+    <button class="burger" id="burger" aria-label="Меню"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<!-- ===== HERO ===== -->
+<section class="hero" id="hero">
+  <div class="container hero__inner">
+    <div class="hero__content">
+      <div class="hero__badge">CRM-интеграция · Веб-дизайн · Автоматизация · СПб и Россия</div>
+      <h1 class="hero__title">Настраиваем CRM<br>и создаём сайты,<br><span class="accent">которые продают</span></h1>
+      <p class="hero__desc">Внедряем amoCRM, Битрикс24, HubSpot и другие системы. Проектируем сайты и лендинги. Автоматизируем продажи так, чтобы менеджеры занимались клиентами, а не рутиной.</p>
+      <div class="hero__cta">
+        <a href="#contact" class="btn btn--lg btn--primary">Обсудить проект</a>
+        <a href="#services" class="btn btn--lg btn--ghost">Наши услуги</a>
+      </div>
+      <div class="hero__tags">
+        <span class="tag">amoCRM</span>
+        <span class="tag">Битрикс24</span>
+        <span class="tag">HubSpot</span>
+        <span class="tag">Salesforce</span>
+        <span class="tag">Веб-дизайн</span>
+        <span class="tag">Автоматизация</span>
+      </div>
+    </div>
+    <div class="hero__card">
+      <div class="hero__stats-card">
+        <div class="sc-item">
+          <div class="sc-num"><span data-target="150">0</span>+</div>
+          <div class="sc-label">проектов завершено</div>
+        </div>
+        <div class="sc-item">
+          <div class="sc-num"><span data-target="8">0</span></div>
+          <div class="sc-label">CRM-систем в арсенале</div>
+        </div>
+        <div class="sc-item sc-item--accent">
+          <div class="sc-num"><span data-target="98">0</span>%</div>
+          <div class="sc-label">клиентов рекомендуют</div>
+        </div>
+        <div class="sc-item">
+          <div class="sc-num"><span data-target="3">0</span></div>
+          <div class="sc-label">года на рынке</div>
+        </div>
+      </div>
+      <div class="hero__usp">
+        <div class="usp-row"><span class="usp-check">✓</span> Внедрение за 2–4 недели</div>
+        <div class="usp-row"><span class="usp-check">✓</span> Обучение команды включено</div>
+        <div class="usp-row"><span class="usp-check">✓</span> Поддержка 3 месяца после сдачи</div>
+        <div class="usp-row"><span class="usp-check">✓</span> Фиксированная цена в договоре</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== НАПРАВЛЕНИЯ ===== -->
+<section class="directions" id="directions">
+  <div class="container">
+    <h2 class="section-title section-title--center">Два направления — одна команда</h2>
+    <p class="section-sub section-sub--center">Не нужно искать разных подрядчиков. Мы закрываем и техническую часть, и визуальную</p>
+    <div class="dir-grid">
+      <div class="dir dir--crm">
+        <div class="dir__icon">
+          <svg width="48" height="48" viewBox="0 0 48 48" fill="none"><rect width="48" height="48" rx="14" fill="#ede9fe"/><rect x="10" y="10" width="12" height="12" rx="3" fill="#4338ca" opacity=".8"/><rect x="26" y="10" width="12" height="12" rx="3" fill="#4338ca" opacity=".4"/><rect x="10" y="26" width="12" height="12" rx="3" fill="#4338ca" opacity=".4"/><rect x="26" y="26" width="12" height="12" rx="3" fill="#4338ca" opacity=".8"/><path d="M22 16h4M16 22v4M26 32h6M32 26v6" stroke="#4338ca" stroke-width="1.5" stroke-linecap="round"/></svg>
+        </div>
+        <h3 class="dir__title">CRM-интеграция</h3>
+        <p class="dir__desc">Внедряем CRM-системы с нуля или настраиваем существующие. Интегрируем с сайтом, мессенджерами, телефонией, почтой и другими сервисами. Строим автоматические воронки продаж.</p>
+        <ul class="dir__list">
+          <li>Внедрение и настройка CRM</li>
+          <li>Интеграция с внешними сервисами</li>
+          <li>Автоматизация воронки продаж</li>
+          <li>Обучение команды</li>
+          <li>Техническая поддержка</li>
+        </ul>
+        <a href="#services" class="btn btn--outline">Подробнее об услугах</a>
+      </div>
+      <div class="dir dir--web">
+        <div class="dir__icon">
+          <svg width="48" height="48" viewBox="0 0 48 48" fill="none"><rect width="48" height="48" rx="14" fill="#ede9fe"/><rect x="8" y="12" width="32" height="24" rx="4" stroke="#4338ca" stroke-width="2"/><path d="M8 18h32" stroke="#4338ca" stroke-width="2"/><circle cx="13" cy="15" r="1.5" fill="#4338ca"/><circle cx="18" cy="15" r="1.5" fill="#4338ca" opacity=".5"/><circle cx="23" cy="15" r="1.5" fill="#4338ca" opacity=".3"/><path d="M14 26h8M14 30h14M30 24l4 4-4 4" stroke="#4338ca" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+        <h3 class="dir__title">Веб-дизайн</h3>
+        <p class="dir__desc">Проектируем и разрабатываем сайты, лендинги и корпоративные порталы. Работаем от UX-исследования до готового продукта. Сайты, которые конвертируют, а не просто красиво выглядят.</p>
+        <ul class="dir__list">
+          <li>Лендинги и landing page</li>
+          <li>Корпоративные сайты</li>
+          <li>UI/UX дизайн и прототипирование</li>
+          <li>Интернет-магазины</li>
+          <li>Редизайн существующих сайтов</li>
+        </ul>
+        <a href="#services" class="btn btn--outline">Подробнее об услугах</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== УСЛУГИ ===== -->
+<section class="services" id="services">
+  <div class="container">
+    <h2 class="section-title section-title--center">Услуги и цены</h2>
+    <p class="section-sub section-sub--center">Фиксированная стоимость — без сюрпризов после подписания договора</p>
+    <div class="srv-grid">
+      <div class="srv srv--featured">
+        <div class="srv__cat">CRM</div>
+        <h3 class="srv__title">Внедрение CRM с нуля</h3>
+        <p class="srv__desc">Анализ бизнес-процессов, выбор системы, настройка воронок, полей, автоматизаций. Интеграция с сайтом и мессенджерами. Обучение команды.</p>
+        <ul class="srv__list">
+          <li><span>→</span> Анализ и выбор CRM под задачи</li>
+          <li><span>→</span> Настройка воронок и полей</li>
+          <li><span>→</span> Интеграция с сайтом / IP-телефонией</li>
+          <li><span>→</span> Подключение мессенджеров</li>
+          <li><span>→</span> Обучение команды (2–4 ч)</li>
+          <li><span>→</span> Поддержка 3 месяца</li>
+        </ul>
+        <div class="srv__price">от 45 000 ₽</div>
+        <a href="#contact" class="btn btn--primary">Обсудить</a>
+      </div>
+      <div class="srv">
+        <div class="srv__cat">CRM</div>
+        <h3 class="srv__title">Аудит и доработка CRM</h3>
+        <p class="srv__desc">Анализируем текущую настройку, находим «дыры» в воронке и исправляем. Для тех, у кого CRM есть, но не работает как надо.</p>
+        <ul class="srv__list">
+          <li><span>→</span> Аудит воронок и автоматизаций</li>
+          <li><span>→</span> Отчёт с рекомендациями</li>
+          <li><span>→</span> Доработка по ТЗ</li>
+          <li><span>→</span> Чистка базы и дедубликация</li>
+        </ul>
+        <div class="srv__price">от 20 000 ₽</div>
+        <a href="#contact" class="btn btn--outline">Обсудить</a>
+      </div>
+      <div class="srv">
+        <div class="srv__cat">CRM</div>
+        <h3 class="srv__title">Автоматизация процессов</h3>
+        <p class="srv__desc">Строим роботов, триггеры и автоматические цепочки: напоминания, уведомления, задачи, рассылки — без участия менеджера.</p>
+        <ul class="srv__list">
+          <li><span>→</span> Роботы и триггеры в CRM</li>
+          <li><span>→</span> Автоматические задачи и письма</li>
+          <li><span>→</span> Интеграция через API</li>
+          <li><span>→</span> Webhook и Zapier/Make</li>
+        </ul>
+        <div class="srv__price">от 15 000 ₽</div>
+        <a href="#contact" class="btn btn--outline">Обсудить</a>
+      </div>
+      <div class="srv">
+        <div class="srv__cat">Веб</div>
+        <h3 class="srv__title">Лендинг / Landing page</h3>
+        <p class="srv__desc">Одностраничный продающий сайт с чёткой структурой, убедительными текстами и формами. Сдача за 7–14 дней.</p>
+        <ul class="srv__list">
+          <li><span>→</span> Анализ аудитории и конкурентов</li>
+          <li><span>→</span> Дизайн и вёрстка</li>
+          <li><span>→</span> Подключение CRM и аналитики</li>
+          <li><span>→</span> Мобильная адаптация</li>
+        </ul>
+        <div class="srv__price">от 35 000 ₽</div>
+        <a href="#contact" class="btn btn--outline">Обсудить</a>
+      </div>
+      <div class="srv">
+        <div class="srv__cat">Веб</div>
+        <h3 class="srv__title">Корпоративный сайт</h3>
+        <p class="srv__desc">Многостраничный сайт компании: главная, услуги, кейсы, команда, блог, контакты. UX-ориентированный дизайн.</p>
+        <ul class="srv__list">
+          <li><span>→</span> UX-исследование и прототип</li>
+          <li><span>→</span> Дизайн всех страниц</li>
+          <li><span>→</span> Разработка и вёрстка</li>
+          <li><span>→</span> CMS под управление контентом</li>
+        </ul>
+        <div class="srv__price">от 90 000 ₽</div>
+        <a href="#contact" class="btn btn--outline">Обсудить</a>
+      </div>
+      <div class="srv">
+        <div class="srv__cat">Поддержка</div>
+        <h3 class="srv__title">Техподдержка и сопровождение</h3>
+        <p class="srv__desc">Ежемесячная поддержка CRM и сайта: обновления, доработки, консультации, мониторинг. Приоритетная реакция за 2 часа.</p>
+        <ul class="srv__list">
+          <li><span>→</span> Поддержка CRM и сайта</li>
+          <li><span>→</span> Доработки до 4 ч/мес</li>
+          <li><span>→</span> Ответ за 2 часа в рабочие дни</li>
+          <li><span>→</span> Отчёт по работам</li>
+        </ul>
+        <div class="srv__price">от 9 000 ₽/мес</div>
+        <a href="#contact" class="btn btn--outline">Обсудить</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== ПРАЙС ===== -->
+<section class="price" id="price">
+  <div class="container">
+    <h2 class="section-title section-title--center">Все услуги и цены</h2>
+    <div class="price-wrap">
+      <table class="price-table">
+        <thead>
+          <tr><th>Услуга</th><th>Сроки</th><th>Стоимость</th></tr>
+        </thead>
+        <tbody>
+          <tr><td colspan="3" class="price-cat">CRM-интеграция</td></tr>
+          <tr class="price-highlight">
+            <td><strong>Внедрение CRM с нуля</strong></td>
+            <td>2–4 недели</td>
+            <td class="price-val"><strong>от 45 000 ₽</strong></td>
+          </tr>
+          <tr>
+            <td>Аудит и доработка CRM</td>
+            <td>3–7 дней</td>
+            <td class="price-val">от 20 000 ₽</td>
+          </tr>
+          <tr>
+            <td>Автоматизация процессов</td>
+            <td>1–2 недели</td>
+            <td class="price-val">от 15 000 ₽</td>
+          </tr>
+          <tr>
+            <td>Интеграция CRM + сайт</td>
+            <td>3–5 дней</td>
+            <td class="price-val">от 12 000 ₽</td>
+          </tr>
+          <tr>
+            <td>Подключение телефонии</td>
+            <td>1–3 дня</td>
+            <td class="price-val">от 8 000 ₽</td>
+          </tr>
+          <tr><td colspan="3" class="price-cat">Веб-дизайн</td></tr>
+          <tr>
+            <td>Лендинг / Landing page</td>
+            <td>7–14 дней</td>
+            <td class="price-val">от 35 000 ₽</td>
+          </tr>
+          <tr class="price-highlight">
+            <td><strong>Корпоративный сайт</strong></td>
+            <td>3–6 недель</td>
+            <td class="price-val"><strong>от 90 000 ₽</strong></td>
+          </tr>
+          <tr>
+            <td>UI/UX дизайн (прототип)</td>
+            <td>1–2 недели</td>
+            <td class="price-val">от 25 000 ₽</td>
+          </tr>
+          <tr>
+            <td>Редизайн сайта</td>
+            <td>2–3 недели</td>
+            <td class="price-val">от 40 000 ₽</td>
+          </tr>
+          <tr class="price-total">
+            <td><strong>Техподдержка</strong></td>
+            <td>Ежемесячно</td>
+            <td class="price-val"><strong>от 9 000 ₽/мес</strong></td>
+          </tr>
+        </tbody>
+      </table>
+      <div class="price-note">
+        <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><circle cx="10" cy="10" r="10" fill="#ede9fe"/><path d="M10 9v5M10 7v.5" stroke="#4338ca" stroke-width="1.8" stroke-linecap="round"/></svg>
+        Стоимость фиксируется в договоре до начала работ. Оплата поэтапно: предоплата 50% → остаток при сдаче. Никаких доплат без согласования.
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CRM-СИСТЕМЫ ===== -->
+<section class="crm-section" id="crm">
+  <div class="container">
+    <h2 class="section-title section-title--center">CRM-системы в нашем арсенале</h2>
+    <p class="section-sub section-sub--center">Работаем с 8 платформами — подберём ту, что подойдёт именно под ваш бизнес</p>
+    <div class="crm-grid">
+      <div class="crm-card crm-card--featured">
+        <div class="crm-card__name">amoCRM</div>
+        <div class="crm-card__badge">Сертифицирован</div>
+        <p class="crm-card__desc">Идеал для B2B-продаж. Простая воронка, мессенджеры, мощные интеграции.</p>
+      </div>
+      <div class="crm-card crm-card--featured">
+        <div class="crm-card__name">Битрикс24</div>
+        <div class="crm-card__badge">Сертифицирован</div>
+        <p class="crm-card__desc">Всё-в-одном: CRM, задачи, документы, корпоративный портал.</p>
+      </div>
+      <div class="crm-card">
+        <div class="crm-card__name">HubSpot</div>
+        <p class="crm-card__desc">Мощный маркетинговый инструмент. Бесплатная база + платные модули.</p>
+      </div>
+      <div class="crm-card">
+        <div class="crm-card__name">Salesforce</div>
+        <p class="crm-card__desc">Корпоративный стандарт для крупного бизнеса. Гибкая кастомизация.</p>
+      </div>
+      <div class="crm-card">
+        <div class="crm-card__name">RetailCRM</div>
+        <p class="crm-card__desc">Специализация — e-commerce и интернет-магазины.</p>
+      </div>
+      <div class="crm-card">
+        <div class="crm-card__name">МойСклад</div>
+        <p class="crm-card__desc">Торговля и склад: управление товарами, заказами и остатками.</p>
+      </div>
+      <div class="crm-card">
+        <div class="crm-card__name">Planfix</div>
+        <p class="crm-card__desc">Проектная CRM для сервисных компаний и агентств.</p>
+      </div>
+      <div class="crm-card">
+        <div class="crm-card__name">Мегаплан</div>
+        <p class="crm-card__desc">Российская CRM с удобным планировщиком задач.</p>
+      </div>
+    </div>
+    <div class="crm-note">Не знаете, какая CRM нужна? — Проведём бесплатный консалтинг и порекомендуем подходящую под ваши задачи.</div>
+  </div>
+</section>
+
+<!-- ===== КЕЙСЫ ===== -->
+<section class="works" id="works">
+  <div class="container">
+    <h2 class="section-title section-title--center">Кейсы</h2>
+    <p class="section-sub section-sub--center">Три истории из разных ниш</p>
+    <div class="works-grid">
+      <div class="work-card">
+        <div class="work-card__tag">CRM + Автоматизация</div>
+        <h3 class="work-card__title">Застройщик, 15 менеджеров</h3>
+        <p class="work-card__challenge"><strong>Задача:</strong> Сделки терялись, менеджеры забывали перезванивать, нет понимания конверсии по этапам.</p>
+        <p class="work-card__solution"><strong>Решение:</strong> Внедрили amoCRM, настроили воронку из 9 этапов, подключили IP-телефонию и WhatsApp. Роботы ставят задачи автоматически.</p>
+        <div class="work-card__results">
+          <div class="work-result"><span>+34%</span> конверсия в сделку</div>
+          <div class="work-result"><span>−60%</span> потерянных лидов</div>
+        </div>
+      </div>
+      <div class="work-card">
+        <div class="work-card__tag">Веб-дизайн + CRM</div>
+        <h3 class="work-card__title">Юридическая компания</h3>
+        <p class="work-card__challenge"><strong>Задача:</strong> Старый сайт не конвертировал, заявки приходили на почту и терялись.</p>
+        <p class="work-card__solution"><strong>Решение:</strong> Разработали новый лендинг, все заявки автоматически попадают в Битрикс24 с источником трафика.</p>
+        <div class="work-card__results">
+          <div class="work-result"><span>×2,8</span> конверсия сайта</div>
+          <div class="work-result"><span>0</span> потерянных заявок</div>
+        </div>
+      </div>
+      <div class="work-card">
+        <div class="work-card__tag">Интеграция API</div>
+        <h3 class="work-card__title">Интернет-магазин</h3>
+        <p class="work-card__challenge"><strong>Задача:</strong> Заказы из CMS в CRM переносились вручную, менеджеры тратили 2 часа в день.</p>
+        <p class="work-card__solution"><strong>Решение:</strong> Написали интеграцию сайта с RetailCRM через API. Заказы, клиенты и статусы синхронизируются в реальном времени.</p>
+        <div class="work-card__results">
+          <div class="work-result"><span>−2ч</span> ручной работы ежедневно</div>
+          <div class="work-result"><span>100%</span> синхронизация данных</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== ПРОЦЕСС ===== -->
+<section class="process" id="process">
+  <div class="container">
+    <h2 class="section-title section-title--center">Как мы работаем</h2>
+    <p class="section-sub section-sub--center">Пять шагов — от бриф-звонка до готового проекта с поддержкой</p>
+    <div class="steps-grid">
+      <div class="step">
+        <div class="step__num">01</div>
+        <h3 class="step__title">Созвон-брифинг</h3>
+        <p class="step__desc">30–45 минут: разбираем задачи, текущую ситуацию и цели. Определяем объём работ. Бесплатно.</p>
+      </div>
+      <div class="step">
+        <div class="step__num">02</div>
+        <h3 class="step__title">Техническое задание</h3>
+        <p class="step__desc">Готовим ТЗ с описанием всего функционала. Фиксируем стоимость и сроки. Подписываем договор.</p>
+      </div>
+      <div class="step">
+        <div class="step__num">03</div>
+        <h3 class="step__title">Разработка</h3>
+        <p class="step__desc">Ведём работу в трекере — видите прогресс в реальном времени. Итерации и согласования по ходу.</p>
+      </div>
+      <div class="step">
+        <div class="step__num">04</div>
+        <h3 class="step__title">Тестирование и сдача</h3>
+        <p class="step__desc">Проверяем каждый сценарий. Обучаем команду. Сдаём с документацией. Принимаете — платите остаток.</p>
+      </div>
+      <div class="step">
+        <div class="step__num">05</div>
+        <h3 class="step__title">Поддержка</h3>
+        <p class="step__desc">3 месяца бесплатной поддержки после сдачи. Отвечаем на вопросы, исправляем баги, консультируем.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== ОТЗЫВЫ ===== -->
+<section class="reviews" id="reviews">
+  <div class="container">
+    <h2 class="section-title section-title--center">Что говорят клиенты</h2>
+    <div class="reviews-grid">
+      <div class="review">
+        <div class="review__header">
+          <div class="review__avatar">РН</div>
+          <div>
+            <div class="review__name">Роман Н.</div>
+            <div class="review__role">Руководитель отдела продаж, строительство</div>
+          </div>
+          <div class="review__stars">★★★★★</div>
+        </div>
+        <p class="review__text">«Внедрили amoCRM за 3 недели. Раньше менеджеры работали в Excel — сейчас вся история клиентов, задачи и звонки в одном месте. Конверсия из лида в сделку выросла на треть. Ребята сделали обучение — команда разобралась за день.»</p>
+        <div class="review__result">+34% конверсии за 2 месяца</div>
+      </div>
+      <div class="review">
+        <div class="review__header">
+          <div class="review__avatar">ВА</div>
+          <div>
+            <div class="review__name">Виктория А.</div>
+            <div class="review__role">Основатель, маркетинговое агентство</div>
+          </div>
+          <div class="review__stars">★★★★★</div>
+        </div>
+        <p class="review__text">«Заказали лендинг и интеграцию с CRM. Результат превзошёл ожидания — сайт чистый, быстрый, все заявки прилетают в Битрикс24 с UTM-метками. Теперь точно знаем, какой канал даёт лиды. Продолжаем сотрудничество по поддержке.»</p>
+        <div class="review__result">×2,8 конверсия нового лендинга</div>
+      </div>
+      <div class="review">
+        <div class="review__header">
+          <div class="review__avatar">ДК</div>
+          <div>
+            <div class="review__name">Дмитрий К.</div>
+            <div class="review__role">Директор, e-commerce 300+ SKU</div>
+          </div>
+          <div class="review__stars">★★★★★</div>
+        </div>
+        <p class="review__text">«Давно хотели убрать ручной перенос заказов из магазина в CRM. CRM Studio за неделю написали интеграцию. Теперь всё летит автоматически — заказы, клиенты, статусы. Два часа в день вернулись команде. Цена и скорость — отличные.»</p>
+        <div class="review__result">2 часа ежедневной рутины убрали</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FAQ ===== -->
+<section class="faq" id="faq">
+  <div class="container">
+    <h2 class="section-title section-title--center">Частые вопросы</h2>
+    <div class="faq-list">
+      <details class="faq__item">
+        <summary class="faq__question">Какую CRM выбрать — amoCRM или Битрикс24?
+          <svg class="faq__arrow" width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M5 8l5 5 5-5" stroke="#4338ca" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </summary>
+        <div class="faq__answer">Зависит от задач. amoCRM — лучший выбор для отделов продаж B2B: простая воронка, отличные интеграции с мессенджерами. Битрикс24 — если нужен корпоративный портал, задачи, документы плюс CRM в одном. Проведём бесплатный консалтинг и порекомендуем под ваш случай.</div>
+      </details>
+      <details class="faq__item">
+        <summary class="faq__question">Сколько времени занимает внедрение CRM?
+          <svg class="faq__arrow" width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M5 8l5 5 5-5" stroke="#4338ca" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </summary>
+        <div class="faq__answer">Стандартное внедрение с нуля — 2–4 недели. Аудит и доработка существующей CRM — 3–7 дней. Интеграция сайта с CRM — 3–5 дней. Точные сроки фиксируем в ТЗ до начала работ.</div>
+      </details>
+      <details class="faq__item">
+        <summary class="faq__question">Обучаете ли сотрудников работе с CRM?
+          <svg class="faq__arrow" width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M5 8l5 5 5-5" stroke="#4338ca" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </summary>
+        <div class="faq__answer">Да, обучение включено в стоимость внедрения. Проводим онлайн-сессии для менеджеров (2–4 часа) и отдельно для руководителей и администраторов. Записываем видео-инструкции и оставляем документацию.</div>
+      </details>
+      <details class="faq__item">
+        <summary class="faq__question">Работаете ли удалённо с регионами?
+          <svg class="faq__arrow" width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M5 8l5 5 5-5" stroke="#4338ca" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </summary>
+        <div class="faq__answer">Да. 90% работ проходит полностью удалённо — всё через Zoom, Telegram и трекер задач. Базируемся в Санкт-Петербурге, но работаем с клиентами по всей России и СНГ.</div>
+      </details>
+      <details class="faq__item">
+        <summary class="faq__question">Что если после сдачи что-то сломается?
+          <svg class="faq__arrow" width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M5 8l5 5 5-5" stroke="#4338ca" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </summary>
+        <div class="faq__answer">3 месяца бесплатной поддержки после сдачи — гарантия качества нашей работы. Баги исправляем без доплаты. Ответ в течение 2 рабочих часов. После 3 месяцев — переходим на ежемесячный план поддержки.</div>
+      </details>
+      <details class="faq__item">
+        <summary class="faq__question">Делаете ли вы сайты на конкретных CMS?
+          <svg class="faq__arrow" width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M5 8l5 5 5-5" stroke="#4338ca" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </summary>
+        <div class="faq__answer">Работаем с Tilda, WordPress, Bitrix CMS и разработкой на фреймворках (Vue, React). Под каждый проект выбираем платформу исходя из задач: лендинги — Tilda, корпоративные сайты — WordPress или кастом, порталы — Bitrix.</div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- ===== ФОРМА ===== -->
+<section class="contact" id="contact">
+  <div class="container">
+    <div class="contact-inner">
+      <div class="contact-info">
+        <h2 class="section-title">Обсудим<br>ваш проект?</h2>
+        <p class="section-sub">Расскажите задачу — оценим за 24 часа и предложим решение. Первый созвон бесплатный.</p>
+        <div class="contact-cards">
+          <div class="contact-card">
+            <svg width="22" height="22" viewBox="0 0 22 22" fill="none"><path d="M3 5a2 2 0 012-2h2.5l1 4-2 1.5a12 12 0 005 5l1.5-2 4 1V17a2 2 0 01-2 2A16 16 0 013 5z" stroke="#4338ca" stroke-width="1.8" stroke-linejoin="round"/></svg>
+            <div>
+              <div class="contact-card__label">Телефон</div>
+              <a href="tel:+78124567890" class="contact-card__val">+7 (812) 456-78-90</a>
+            </div>
+          </div>
+          <div class="contact-card">
+            <svg width="22" height="22" viewBox="0 0 22 22" fill="none"><path d="M19 3L9 13M19 3l-6 18-4-8-8-4 18-6z" stroke="#4338ca" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <div>
+              <div class="contact-card__label">Telegram</div>
+              <a href="https://t.me/crmstudio_spb" target="_blank" rel="noopener" class="contact-card__val">@crmstudio_spb</a>
+            </div>
+          </div>
+          <div class="contact-card">
+            <svg width="22" height="22" viewBox="0 0 22 22" fill="none"><path d="M3 5h16a1 1 0 011 1v10a1 1 0 01-1 1H3a1 1 0 01-1-1V6a1 1 0 011-1z" stroke="#4338ca" stroke-width="1.8"/><path d="M2 6l9 7 9-7" stroke="#4338ca" stroke-width="1.8" stroke-linecap="round"/></svg>
+            <div>
+              <div class="contact-card__label">Email</div>
+              <a href="mailto:hello@crmstudio.ru" class="contact-card__val">hello@crmstudio.ru</a>
+            </div>
+          </div>
+          <div class="contact-card">
+            <svg width="22" height="22" viewBox="0 0 22 22" fill="none"><circle cx="11" cy="11" r="9" stroke="#4338ca" stroke-width="1.8"/><path d="M11 7v4l2 2" stroke="#4338ca" stroke-width="1.8" stroke-linecap="round"/></svg>
+            <div>
+              <div class="contact-card__label">Режим работы</div>
+              <div class="contact-card__val">Пн–Пт, 10:00–19:00</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="form-wrap">
+        <form class="form" id="leadForm" novalidate>
+          <h3 class="form__title">Заявка на проект</h3>
+          <p class="form__subtitle">Ответим в течение рабочего дня</p>
+          <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off">
+          <div class="form__group">
+            <label class="form__label">Ваше имя *</label>
+            <input type="text" name="name" class="form__input" placeholder="Иван Иванов" required>
+          </div>
+          <div class="form__group">
+            <label class="form__label">Телефон *</label>
+            <input type="tel" name="phone" class="form__input" placeholder="+7 (___) ___-__-__" required>
+          </div>
+          <div class="form__group">
+            <label class="form__label">Тип проекта</label>
+            <select name="type" class="form__input form__select">
+              <option value="">Выберите направление</option>
+              <option>Внедрение CRM с нуля</option>
+              <option>Аудит и доработка CRM</option>
+              <option>Автоматизация процессов</option>
+              <option>Лендинг / Landing page</option>
+              <option>Корпоративный сайт</option>
+              <option>Интеграция сайта с CRM</option>
+              <option>Техподдержка</option>
+              <option>Комплекс (CRM + сайт)</option>
+            </select>
+          </div>
+          <div class="form__group">
+            <label class="form__label">Бюджет</label>
+            <select name="budget" class="form__input form__select">
+              <option value="">Ориентировочный бюджет</option>
+              <option>до 30 000 ₽</option>
+              <option>30 000 – 80 000 ₽</option>
+              <option>80 000 – 200 000 ₽</option>
+              <option>от 200 000 ₽</option>
+            </select>
+          </div>
+          <div class="form__group">
+            <label class="form__label">Опишите задачу</label>
+            <textarea name="comment" class="form__input form__textarea" placeholder="Что нужно сделать, какая CRM уже есть, какие боли..."></textarea>
+          </div>
+          <button type="submit" class="btn btn--primary btn--full">Отправить заявку</button>
+          <p class="form__privacy">Нажимая кнопку, вы соглашаетесь с <a href="#">политикой конфиденциальности</a></p>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer class="footer">
+  <div class="container footer__inner">
+    <div class="footer__logo">
+      <a href="#" class="logo">
+        <span class="logo__icon"><svg width="22" height="22" viewBox="0 0 30 30" fill="none"><rect width="30" height="30" rx="8" fill="#4338ca"/><rect x="7" y="7" width="7" height="7" rx="2" fill="#a5b4fc"/><rect x="16" y="16" width="7" height="7" rx="2" fill="#a5b4fc"/></svg></span>
+        <span class="logo__text footer__logo-text">CRM<span class="logo__accent">Studio</span></span>
+      </a>
+      <p class="footer__tagline">CRM-интеграция · Веб-дизайн · Санкт-Петербург</p>
+    </div>
+    <nav class="footer__nav">
+      <a href="#services">Услуги</a>
+      <a href="#crm">CRM-системы</a>
+      <a href="#works">Кейсы</a>
+      <a href="#process">Процесс</a>
+      <a href="#reviews">Отзывы</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <div class="footer__legal">
+      <a href="tel:+78124567890" class="footer__phone">+7 (812) 456-78-90</a>
+      <p style="font-size:13px;color:rgba(255,255,255,0.5)">hello@crmstudio.ru</p>
+      <p><a href="#" style="font-size:13px;color:rgba(255,255,255,0.4);text-decoration:none">Политика конфиденциальности</a></p>
+      <p class="footer__copy">© <span id="year"></span> CRM Studio. Все права защищены.</p>
+    </div>
+  </div>
+</footer>
+
+<!-- ===== FAB ===== -->
+<a href="https://t.me/crmstudio_spb" class="fab" target="_blank" rel="noopener" title="Написать в Telegram">
+  <svg width="26" height="26" viewBox="0 0 24 24" fill="none"><path d="M21.5 2.5L2 10l7 2.5M21.5 2.5l-5.5 19-7-9M21.5 2.5L9 12.5m0 0L11.5 21" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+</a>
+
+<script src="script.js"></script>
+</body>
+</html>
